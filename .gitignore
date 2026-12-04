@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# regenerable or large
+data/synthetic/
+runs/
+preds/
+data/real_forms/*.progress.json
